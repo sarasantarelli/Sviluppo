@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Test Rischio Incendio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: una colonna stretta, una domanda per schermata, come un modulo di sopralluogo. */
+:root{
+  --bg:#f3f5f6; --surface:#ffffff; --ink:#12202b; --muted:#56646f; --line:#d5dde2;
+  --signal:#c4301d; --signal-ink:#ffffff;
+  --ok:#1b7a4b; --warn:#a9680a; --bad:#c4301d;
+  --ok-bg:#e3f2ea; --warn-bg:#fbf0dc; --bad-bg:#fbe6e2;
+  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f171d; --surface:#17222a; --ink:#e8eef2; --muted:#9aa9b4; --line:#2b3a45;
+  --signal:#e0553f; --signal-ink:#14090a;
+  --ok:#4fc487; --warn:#e3a84a; --bad:#f07a68;
+  --ok-bg:#153023; --warn-bg:#3a2d12; --bad-bg:#3b1a15; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f171d; --surface:#17222a; --ink:#e8eef2; --muted:#9aa9b4; --line:#2b3a45;
+  --signal:#e0553f; --signal-ink:#14090a;
+  --ok:#4fc487; --warn:#e3a84a; --bad:#f07a68;
+  --ok-bg:#153023; --warn-bg:#3a2d12; --bad-bg:#3b1a15; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.5;
+  padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+h1,h2{line-height:1.2;text-wrap:balance;margin:0}
+h1{font-size:1.75rem;font-weight:600}
+h2{font-size:1.25rem;font-weight:600}
+p{margin:0}
+.label{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;gap:16px}
+.muted{color:var(--muted)}
+button,input,select{font:inherit;color:inherit}
+.btn{appearance:none;border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:14px 16px;min-height:48px;text-align:left;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.btn.primary{background:var(--signal);border-color:var(--signal);color:var(--signal-ink);font-weight:600;text-align:center}
+.btn.primary:hover{filter:brightness(.94)}
+.btn.link{border:0;background:none;color:var(--muted);text-decoration:underline;padding:8px 0;min-height:40px;width:fit-content}
+.options{display:grid;gap:10px}
+.progress{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.progress>span{display:block;height:100%;background:var(--signal);transition:width .2s}
+.hint{font-size:.875rem;color:var(--muted)}
+.result{display:flex;flex-direction:column;gap:14px;border-radius:6px;padding:20px;border:2px solid}
+.result.basso{background:var(--ok-bg);border-color:var(--ok)}
+.result.medio{background:var(--warn-bg);border-color:var(--warn)}
+.result.alto{background:var(--bad-bg);border-color:var(--bad)}
+.result .level{font-family:var(--font-mono);font-size:1.5rem;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
+.result.basso .level{color:var(--ok)}.result.medio .level{color:var(--warn)}.result.alto .level{color:var(--bad)}
+.gaps{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px}
+.gaps li{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;background:var(--surface);border:1px solid var(--line);border-radius:6px}
+.tag{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;padding:2px 6px;border-radius:3px;white-space:nowrap;margin-top:3px}
+.tag.no{background:var(--bad-bg);color:var(--bad)}.tag.part{background:var(--warn-bg);color:var(--warn)}
+form{display:flex;flex-direction:column;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.875rem;font-weight:500}
+input[type=text],input[type=email],input[type=tel],select{min-height:48px;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);width:100%}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.875rem;color:var(--muted)}
+.consent input{margin-top:4px;width:18px;height:18px;flex:none}
+.notice{font-size:.8125rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.status{padding:12px;border-radius:6px;background:var(--ok-bg);color:var(--ok);font-weight:500}
+.status.err{background:var(--bad-bg);color:var(--bad)}
+</style>
+
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+
+<script>
+/* ===== CONFIGURAZIONE (da compilare) ===== */
+const CONFIG = {
+  studio: "Il tuo studio",          // nome mostrato nel modulo
+  formEndpoint: "",                 // URL del servizio che riceve i contatti (es. Formspree). Vuoto = modalità prova
+  privacyUrl: ""                    // link all'informativa privacy (obbligatoria prima di raccogliere dati)
+};
+
+const ATTIVITA = [
+  ["ufficio","Ufficio / studio professionale",0],
+  ["negozio","Negozio / commercio al dettaglio",1],
+  ["ristorazione","Bar / ristorante / cucina",2],
+  ["laboratorio","Laboratorio / officina / produzione",3],
+  ["magazzino","Magazzino / deposito",3],
+  ["altro","Altra attività",1]
+];
+
+const DOMANDE = [
+  {id:"vri",  t:"Esiste una valutazione del rischio incendio scritta e aggiornata?", h:"Rifatta dopo ogni modifica importante di locali, attività o impianti."},
+  {id:"est",  t:"Gli estintori sono presenti, segnalati e con controllo periodico registrato?", h:"Cartellino di revisione in corso e registro dei controlli."},
+  {id:"esodo",t:"Le vie di esodo sono libere, segnalate e le porte si aprono nel verso dell'esodo?", h:"Niente merce, arredi o chiavi a bloccare uscite e corridoi."},
+  {id:"piano",t:"C'è un piano di emergenza ed evacuazione con planimetrie esposte?", h:"Con le procedure scritte e il punto di raccolta indicato."},
+  {id:"add",  t:"Gli addetti antincendio sono designati e hanno fatto la formazione?", h:"Nominativi, attestati e rinnovi in regola."},
+  {id:"prova",t:"Fate almeno una prova di evacuazione all'anno?", h:"Con verbale firmato."},
+  {id:"elet", t:"L'impianto elettrico ha la dichiarazione di conformità e una manutenzione regolare?", h:"Quadri in ordine, nessuna prolunga o ciabatta usata come soluzione fissa."},
+  {id:"infi", t:"Materiali infiammabili (carta, solventi, bombole) sono stoccati separati e controllati?", h:"Quantità ridotte nei locali di lavoro, deposito dedicato per il resto."},
+  {id:"reg",  t:"Il registro dei controlli antincendio è compilato e aggiornato?", h:"Tutte le verifiche periodiche con data e firma."},
+  {id:"emer", t:"L'illuminazione di emergenza funziona ed è verificata?", h:"Prova periodica con registrazione."}
+];
+
+const RISP = [["si","Sì",0],["parte","In parte",1],["no","No",2],["nonso","Non so",2]];
+
+const el = document.getElementById("app");
+const state = {step:-1, attivita:null, risp:{}};   // step -1 = intro
+
+function h(tag, attrs, ...kids){
+  const n = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})){
+    if (k==="class") n.className=v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if (v===true) n.setAttribute(k,"");
+    else if (v!==false && v!=null) n.setAttribute(k,v);
+  }
+  for (const c of kids.flat()) if (c!=null) n.append(c.nodeType?c:document.createTextNode(c));
+  return n;
+}
+function mount(...nodes){ el.replaceChildren(...nodes); window.scrollTo(0,0); }
+
+function intro(){
+  mount(
+    h("div",{class:"card"},
+      h("span",{class:"label"},"Test gratuito · 3 minuti"),
+      h("h1",{},"Quanto è esposta la tua attività al rischio incendio?"),
+      h("p",{class:"muted"},"10 domande sulla situazione reale dei tuoi locali. Alla fine vedi il livello di rischio e i punti da sistemare per primi."),
+      h("div",{class:"field"},
+        h("label",{for:"att"},"Che tipo di attività è?"),
+        (()=>{const s=h("select",{id:"att"},h("option",{value:""},"Scegli…"),
+          ...ATTIVITA.map(a=>h("option",{value:a[0]},a[1])));
+          s.addEventListener("change",()=>{state.attivita=s.value||null; b.disabled=!state.attivita;});
+          return s;})()
+      ),
+      (window.b = h("button",{class:"btn primary",disabled:true,onclick:()=>{state.step=0;domanda();}},"Inizia il test")),
+      h("p",{class:"notice"},"Il risultato è indicativo e non sostituisce la valutazione del rischio redatta da un professionista.")
+    )
+  );
+}
+
+function domanda(){
+  const i = state.step, d = DOMANDE[i];
+  const pct = Math.round(i/DOMANDE.length*100);
+  mount(
+    h("div",{class:"progress",role:"progressbar","aria-valuemin":0,"aria-valuemax":100,"aria-valuenow":pct},h("span",{style:`width:${pct}%`})),
+    h("div",{class:"card"},
+      h("span",{class:"label"},`Domanda ${i+1} di ${DOMANDE.length}`),
+      h("h2",{},d.t),
+      h("p",{class:"hint"},d.h),
+      h("div",{class:"options"}, RISP.map(r=>h("button",{class:"btn",onclick:()=>{
+        state.risp[d.id]=r[0];
+        if (i+1<DOMANDE.length){state.step=i+1;domanda();} else risultato();
+      }},r[1])))
+    ),
+    i>0 ? h("button",{class:"btn link",onclick:()=>{state.step=i-1;domanda();}},"← Indietro") : null
+  );
+}
+
+function calcola(){
+  let p = ATTIVITA.find(a=>a[0]===state.attivita)[2];
+  const gaps=[];
+  for (const d of DOMANDE){
+    const r = RISP.find(x=>x[0]===state.risp[d.id]);
+    p += r[2];
+    if (r[2]>0) gaps.push({d, parziale: r[0]==="parte", nonso: r[0]==="nonso"});
+  }
+  gaps.sort((a,b)=>a.parziale-b.parziale);
+  const livello = p<=6 ? "basso" : p<=12 ? "medio" : "alto";
+  return {p, livello, gaps};
+}
+
+const MSG = {
+  basso:"La base è in ordine. Restano da verificare i punti sotto, poi conviene un controllo periodico.",
+  medio:"Ci sono carenze che in un controllo o in un'emergenza pesano. Conviene sistemarle in tempi brevi.",
+  alto:"Mancano elementi essenziali. È il caso di intervenire presto, a partire dai punti segnati sotto."
+};
+
+function risultato(){
+  const {livello,gaps} = calcola();
+  mount(
+    h("div",{class:`result ${livello}`},
+      h("span",{class:"label"},"Livello di rischio stimato"),
+      h("div",{class:"level"},livello),
+      h("p",{},MSG[livello])
+    ),
+    gaps.length ? h("div",{class:"card"},
+      h("h2",{},"Punti da sistemare"),
+      h("ul",{class:"gaps"}, gaps.map(g=>h("li",{},
+        h("span",{class:`tag ${g.parziale?"part":"no"}`}, g.parziale?"In parte":(g.nonso?"Da verificare":"Manca")),
+        h("span",{},g.d.t)
+      )))
+    ) : null,
+    formContatto(livello),
+    h("button",{class:"btn link",onclick:()=>{state.step=-1;state.risp={};state.attivita=null;intro();}},"Rifai il test")
+  );
+}
+
+function formContatto(livello){
+  const out = h("div",{id:"esito"});
+  const f = h("form",{novalidate:true},
+    h("h2",{},"Ricevi il report completo"),
+    h("p",{class:"muted"},`${CONFIG.studio} ti invia il riepilogo dei punti critici e ti dice da dove partire. Nessun impegno.`),
+    campo("nome","Nome e cognome","text","name"),
+    campo("azienda","Azienda","text","organization"),
+    campo("email","Email di lavoro","email","email"),
+    campo("tel","Telefono (facoltativo)","tel","tel"),
+    h("label",{class:"consent",for:"cons"},
+      h("input",{type:"checkbox",id:"cons"}),
+      h("span",{},"Acconsento al trattamento dei miei dati per ricevere il report e essere contattato. ",
+        CONFIG.privacyUrl ? h("a",{href:CONFIG.privacyUrl,target:"_blank",rel:"noopener"},"Informativa privacy") : "[Informativa privacy da inserire]")
+    ),
+    h("button",{class:"btn primary",type:"submit"},"Invia e ricevi il report"),
+    out
+  );
+  f.addEventListener("submit",async ev=>{
+    ev.preventDefault();
+    const v = id=>f.querySelector("#"+id).value.trim();
+    if (!v("nome")||!/^\S+@\S+\.\S+$/.test(v("email"))||!f.querySelector("#cons").checked){
+      out.replaceChildren(h("p",{class:"status err"},"Inserisci nome, un'email valida e accetta il consenso."));return;
+    }
+    const payload = {nome:v("nome"),azienda:v("azienda"),email:v("email"),telefono:v("tel"),
+      attivita:state.attivita,livello,risposte:state.risp,data:new Date().toISOString()};
+    if (!CONFIG.formEndpoint){
+      out.replaceChildren(h("p",{class:"status"},"Modalità prova: il modulo funziona ma i dati non vengono inviati a nessuno."));
+      return;
+    }
+    try{
+      const r = await fetch(CONFIG.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(payload)});
+      if(!r.ok) throw new Error(r.status);
+      out.replaceChildren(h("p",{class:"status"},"Ricevuto. Ti scriviamo a breve con il report."));
+      f.querySelector("button[type=submit]").disabled=true;
+    }catch(e){
+      out.replaceChildren(h("p",{class:"status err"},"Invio non riuscito. Riprova tra qualche minuto."));
+    }
+  });
+  return h("div",{class:"card"},f,h("p",{class:"notice"},"Test indicativo, basato sulle tue risposte. Non sostituisce la valutazione del rischio incendio di un professionista."));
+}
+function campo(id,lab,type,ac){
+  return h("div",{class:"field"},h("label",{for:id},lab),h("input",{id,type,autocomplete:ac}));
+}
+
+intro();
+</script>
+</body>
+</html>
