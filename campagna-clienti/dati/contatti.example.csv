@@ -1,0 +1,3 @@
+id,nome,segmento,comune,email,telefono,fonte,stato,ultimo_contatto,solleciti,note
+esempio-1,Studio Esempio Uno,commercialista,Milano,info@esempio-uno.example,02 0000000,sito dello studio,da_contattare,,0,Dato di prova
+esempio-2,Studio Esempio Due,consulente_lavoro,Gorgonzola,studio@esempio-due.example,02 1111111,,da_contattare,,0,Senza fonte: non viene preparata

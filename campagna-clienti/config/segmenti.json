@@ -1,0 +1,18 @@
+{
+  "default": {
+    "oggetto": "Clienti che aprono un'attività: sicurezza sul lavoro",
+    "gancio": "I clienti che aprono un'attività con dipendenti hanno subito obblighi su formazione dei lavoratori, valutazione dei rischi, antincendio e primo soccorso, e spesso nessuno glielo dice."
+  },
+  "commercialista": {
+    "oggetto": "Clienti che aprono un'attività: sicurezza sul lavoro",
+    "gancio": "Seguendo l'apertura delle partite IVA, vedete per primi quando nasce un'attività. Chi apre con dipendenti ha subito obblighi su formazione dei lavoratori, valutazione dei rischi, antincendio e primo soccorso, e spesso nessuno glielo dice."
+  },
+  "consulente_lavoro": {
+    "oggetto": "Clienti che assumono: formazione e sicurezza sul lavoro",
+    "gancio": "Seguendo la consulenza del lavoro, vedete per primi quando un cliente assume. Da quel momento scattano formazione dei lavoratori, valutazione dei rischi, antincendio e primo soccorso, e spesso nessuno lo segnala."
+  },
+  "amministratore_condominio": {
+    "oggetto": "Antincendio e planimetrie di emergenza per i condomini",
+    "gancio": "Per i condomini e le parti comuni servono spesso valutazione del rischio incendio, segnaletica e planimetrie di emergenza aggiornate, e sono pratiche che di solito restano ferme finché non arriva un controllo."
+  }
+}
