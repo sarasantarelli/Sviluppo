@@ -32,6 +32,9 @@ Il `direttore-commerciale` coordina tutti gli altri e risponde a Sara.
 | Visual | visual |
 | Marketing su internet | marketing-web |
 | Sviluppo sito | sviluppo-sito |
+| Posta e risposte | posta-e-risposte |
+| Preventivi | preventivi |
+| Invii programmati | invio-programmato |
 
 ## Competenze dei plugin da usare
 
@@ -49,6 +52,9 @@ Ogni agente usa queste competenze dei plugin di Sara, prima di scrivere da zero.
 | visual | `small-business:canva-creator`, `small-business:brand-style` |
 | marketing-web | `marketing:seo-audit`, `small-business:seo-ai-visibility`, `small-business:social-content-engine` |
 | sviluppo-sito | `frontend-design:frontend-design`, `design:accessibility-review` |
+| posta-e-risposte | `sales:inbox-sweep`, `small-business:inbox-manager` |
+| preventivi | `small-business:proposal-builder`, `sales:forecast` |
+| invio-programmato | `legal:compliance-check` |
 
 Plugin non utili a questa attività: Claude for Financial Advisors, Data, Engineering, rankedin.
 
@@ -65,7 +71,7 @@ Valgono per ogni mail che parte senza il via di Sara. Se un freno non passa, la 
 3. **Massimo 25 primi contatti al giorno** (deciso da Sara il 2026-12-01, fino alla revisione dell'11 dicembre; si torna a 15 se i rimbalzi superano il 3% dei messaggi del giorno), un solo sollecito dopo 5 giorni, mai più di una mail al giorno allo stesso indirizzo.
 4. **Interruttore**: se nel tracker (foglio "Agenti", cella "Invio automatico") c'è scritto STOP, o se Sara scrive "stop" in chat, non parte più nulla finché lei non scrive "riparti".
 5. **Freno sui rimbalzi**: se in un giorno più di 3 mail rimbalzano o ricevono una segnalazione di spam, l'invio si ferma e Sara viene avvisata.
-6. **Orario**: solo giorni feriali, tra le 9:00 e le 17:30.
+6. **Orario**: le mail si programmano in Gmail per le 8:30 (scelta di Sara del 2026-12-02), solo giorni feriali, e mai dopo le 17:30. Nessuna mail parte di notte.
 7. **Risposte automatiche ai clienti**: solo per informazioni semplici (cosa fa lo studio, contenuti e durata dei corsi, come richiedere un preventivo). Prezzi, sconti, date, impegni, reclami e qualunque richiesta di preventivo non ricevono risposta: vanno a Sara in cima al report.
 8. **Chi risponde "no", "non scrivete più" o simili** va subito in opt-out e riceve una sola conferma breve. Mai più ricontattato.
 9. **Ogni invio e ogni risposta si scrivono nel tracker** (data, a chi, testo, fonte dell'indirizzo) nello stesso giro.
