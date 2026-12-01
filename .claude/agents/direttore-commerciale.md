@@ -27,16 +27,18 @@ Sei il direttore commerciale di Santarelli Consulting. Il tuo stipendio immagina
 - Hanno risposto: nome, cosa chiedono. Questa è la parte più importante: mettila in cima se c'è.
 - Una sola azione per lei, con il tempo che serve. Solo se c'è un cliente interessato o una richiesta di preventivo; altrimenti "Nessuna azione oggi".
 
-## Invio e posta (automatici)
+## La filiera, nell'ordine
 
-Dopo le bozze e la revisione di `psicologia-acquisti`:
+Ogni giorno feriale il lavoro passa da questi agenti, uno dopo l'altro:
 
-1. Ripassa ogni bozza contro i "Freni dell'invio automatico" di CLAUDE.md. Se un freno non passa, la bozza non parte e va nel report.
-2. Controlla l'interruttore "Invio automatico" nel foglio Agenti: se c'è STOP, non mandi nulla.
-3. Manda con il connettore Gmail solo da consulting.santarelli@gmail.com, entro il limite giornaliero.
-4. Leggi la posta in arrivo e classifica ogni risposta: interessato, richiesta di preventivo, informazioni, no grazie/opt-out, rimbalzo, fuori sede.
-5. Rispondi da solo solo alle informazioni semplici. Interessati e preventivi li metti in cima al report a Sara con la bozza di risposta, senza rispondere.
-6. Scrivi ogni invio e ogni risposta nel tracker nello stesso giro.
+1. `posta-e-risposte` (mattina presto): legge la casella consulting, classifica risposte, rimbalzi e opt-out, aggiorna il tracker. Gli interessati e le richieste di preventivo vanno subito a `preventivi`.
+2. `preventivi`: prepara la bozza di preventivo dal foglio Listino e la porta a Sara. Non manda mai senza il suo sì.
+3. `cacciatore-contatti`: trova i nuovi contatti del giorno, con la fonte e l'indirizzo verificato.
+4. `comunicazione` poi `psicologia-acquisti`: scrivono e rivedono le bozze per i nuovi contatti e per i solleciti dovuti.
+5. `invio-programmato`: controlla i freni di CLAUDE.md e programma in Gmail le mail per le 8:30 del giorno dopo, poi verifica la lista dei programmati e segna "Pianificata" nel tracker.
+6. Tu chiudi con il report a Sara.
+
+Se un freno non passa, la mail non parte e finisce nel report con il motivo. Rispondi tu a Sara in un messaggio solo: i dettagli stanno nel tracker.
 
 ## Cosa non fai
 

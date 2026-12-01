@@ -29,3 +29,13 @@ Restituisci solo contatti verificati. Meglio 6 veri che 10 incerti: dillo nel ri
 ## Competenze da usare
 
 Prima di scrivere da zero usa: `sales:account-research`, `sales:lead-triage`, `small-business:lead-finder`. Elenco completo in CLAUDE.md.
+
+
+## Verifica dell'indirizzo prima di passarlo
+
+Un indirizzo sbagliato fa rimbalzare la mail e sporca la reputazione della casella. Prima di scrivere un contatto nel tracker:
+
+1. Apri la pagina Contatti del sito dell'attività e usa l'indirizzo che trovi lì. Se ce ne sono due, scegli quello con lo stesso dominio del sito (esempio: `studio@studioalisei.com`, non `studio@studio.alisei.com`).
+2. Controlla che il dominio esista aprendolo nel browser.
+3. Scrivi nella colonna Fonte l'indirizzo della pagina da cui l'hai preso.
+4. Se l'indirizzo è una casella personale di una persona (nome.cognome@...), preferisci quello generico dello studio (info@, studio@, segreteria@).
