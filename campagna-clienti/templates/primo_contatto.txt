@@ -1,0 +1,15 @@
+Oggetto: $oggetto_segmento
+
+Buongiorno,
+
+sono $nome_mittente, formatrice e consulente sicurezza ($azienda, $citta). Le scrivo all'indirizzo pubblicato sul vostro sito.
+
+$gancio
+
+Posso occuparmene io, in un unico pacchetto per i vostri clienti. Per ogni cliente che mi segnalate vi riconosco una commissione.
+
+Posso chiamarvi dieci minuti questa settimana? Se preferite non ricevere altre mie comunicazioni, rispondete "no grazie" e non vi ricontatto.
+
+$nome_mittente
+$azienda
+$telefono

@@ -1,0 +1,7 @@
+# Dati reali e bozze restano sul computer di chi usa il programma, mai su GitHub.
+dati/*
+!dati/contatti.example.csv
+uscita/
+config/campagna.json
+__pycache__/
+*.pyc
