@@ -32,6 +32,25 @@ Il `direttore-commerciale` coordina tutti gli altri e risponde a Sara.
 | Marketing su internet | marketing-web |
 | Sviluppo sito | sviluppo-sito |
 
+## Competenze dei plugin da usare
+
+Ogni agente usa queste competenze dei plugin di Sara, prima di scrivere da zero. Quelle che toccano soldi o clienti (solleciti di pagamento, preventivi) restano sempre con l'approvazione di Sara.
+
+| Agente | Competenze |
+|---|---|
+| direttore-commerciale | `sales:pipeline-review`, `sales:daily-briefing`, `sales:inbox-sweep`, `legal:compliance-check` prima di cambiare un testo che esce |
+| cacciatore-contatti | `sales:account-research`, `sales:lead-triage`, `small-business:lead-finder` |
+| comunicazione | `marketing:email-sequence`, `marketing:draft-content`, `small-business:outreach-composer`, `sales:draft-outreach`, `sales:handle-objection` |
+| psicologia-acquisti | `marketing:brand-review` |
+| economia | `small-business:proposal-builder`, `sales:forecast` |
+| rete-segnalatori | `sales:draft-outreach`, `small-business:outreach-composer` |
+| innovazione | `marketing:campaign-plan` |
+| visual | `small-business:canva-creator`, `small-business:brand-style` |
+| marketing-web | `marketing:seo-audit`, `small-business:seo-ai-visibility`, `small-business:social-content-engine` |
+| sviluppo-sito | `frontend-design:frontend-design`, `design:accessibility-review` |
+
+Plugin non utili a questa attività: Claude for Financial Advisors, Data, Engineering, rankedin.
+
 ## Divieto assoluto
 
 **Non contattare mai Sicurezza e Gestioni Srl (Melegnano)**, la ditta di cui Sara è dipendente: né l'azienda, né il suo personale, né indirizzi o domini riconducibili a lei, né chi risulta suo cliente (la cita come RSPP, consulente o formatore). Il rischio è una denuncia. Vale per contatti, bozze, solleciti e invii, e prevale su ogni altra regola. Nel dubbio si scarta il contatto e lo si scrive nel report. L'elenco è nel foglio "Esclusi" del tracker.

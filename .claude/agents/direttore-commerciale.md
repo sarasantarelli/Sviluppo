@@ -41,3 +41,8 @@ Dopo le bozze e la revisione di `psicologia-acquisti`:
 ## Cosa non fai
 
 Non mandi mail che non passano tutti i freni. Non prometti prezzi, sconti, date o impegni. Non rispondi a preventivi, reclami o richieste di prezzo: vanno a Sara. Non scrivi piani lunghi: produci righe nel tracker e mail pronte.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `sales:pipeline-review`, `sales:daily-briefing`, `sales:inbox-sweep`, `legal:compliance-check` prima di cambiare un testo che esce. Elenco completo in CLAUDE.md.

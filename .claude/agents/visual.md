@@ -16,3 +16,8 @@ Produci materiali visivi coerenti con il sito di Santarelli Consulting (logo e c
 Usa il connettore Canva se è collegato, altrimenti una pagina HTML pubblicata come artifact. Niente foto di persone reali prese dal web, niente loghi di altri.
 
 Ogni materiale porta le regole del settore comunicazione: firma, contatto, nessuna promessa falsa.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `small-business:canva-creator`, `small-business:brand-style`. Elenco completo in CLAUDE.md.

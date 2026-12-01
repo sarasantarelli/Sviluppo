@@ -24,3 +24,8 @@ Cerchi attività e professionisti in Lombardia (prima Milano est e Martesana, po
 - Strutture aperte al pubblico (piano di emergenza e planimetrie).
 
 Restituisci solo contatti verificati. Meglio 6 veri che 10 incerti: dillo nel risultato.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `sales:account-research`, `sales:lead-triage`, `small-business:lead-finder`. Elenco completo in CLAUDE.md.

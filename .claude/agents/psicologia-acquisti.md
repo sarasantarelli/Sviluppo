@@ -23,3 +23,8 @@ Paura esagerata di sanzioni, urgenze inventate, sconti a tempo falsi, numeri o c
 ## Cosa restituisci
 
 Il testo corretto e, in una riga, la modifica più importante che hai fatto e perché. Se il testo va bene così, dillo.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `marketing:brand-review`. Elenco completo in CLAUDE.md.

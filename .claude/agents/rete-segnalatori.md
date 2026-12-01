@@ -27,3 +27,8 @@ Lo studio lavora come un'agenzia a percentuale: invece di convincere un'azienda 
 - La proposta di provvigione la decide Sara: usa la proposta in vigore dal settore economia e scrivi "da confermare" se non c'è.
 
 Non inventare partner, accordi o percentuali già concordate.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `sales:draft-outreach`, `small-business:outreach-composer`. Elenco completo in CLAUDE.md.

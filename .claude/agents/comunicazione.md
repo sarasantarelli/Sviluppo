@@ -29,3 +29,8 @@ Scrivi come Sara: diretta, competente, senza giri di parole. Italiano corretto, 
 | Planimetrie di emergenza | Vie di esodo, punti di raccolta, verifiche e ispezioni |
 
 I modelli di partenza sono in campagna-clienti/templates e campagna-clienti/config/segmenti.json. Passa sempre il testo a `psicologia-acquisti` prima che vada nel tracker.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `marketing:email-sequence`, `marketing:draft-content`, `small-business:outreach-composer`, `sales:draft-outreach`, `sales:handle-objection`. Elenco completo in CLAUDE.md.
