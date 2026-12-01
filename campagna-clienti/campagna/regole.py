@@ -10,8 +10,25 @@ def _data(testo):
     return date.fromisoformat(testo) if testo else None
 
 
+# Divieto assoluto: la ditta di cui Sara è dipendente e chi è riconducibile a lei.
+# Il controllo vale su nome, email e note, ignorando spazi e punteggiatura.
+ESCLUSI = ("sicurezzaegestioni", "sicurezzagestioni", "sicurezzaegestion")
+
+
+def _compatto(testo):
+    return re.sub(r"[^a-z0-9]", "", testo.lower())
+
+
+def escluso_per_sempre(contatto):
+    campi = " ".join([contatto.get("nome", ""), contatto.get("email", ""), contatto.get("note", "")])
+    compatto = _compatto(campi)
+    return any(nome in compatto for nome in ESCLUSI)
+
+
 def motivo_blocco(contatto, optout):
     """Restituisce il motivo per cui NON si può scrivere, oppure None."""
+    if escluso_per_sempre(contatto):
+        return "ditta esclusa per sempre (datore di lavoro di Sara)"
     email = contatto["email"].strip().lower()
     if not EMAIL.match(email):
         return "email non valida"

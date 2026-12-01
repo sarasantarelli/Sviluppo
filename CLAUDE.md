@@ -32,6 +32,10 @@ Il `direttore-commerciale` coordina tutti gli altri e risponde a Sara.
 | Marketing su internet | marketing-web |
 | Sviluppo sito | sviluppo-sito |
 
+## Divieto assoluto
+
+**Non contattare mai Sicurezza e Gestioni Srl (Melegnano)**, la ditta di cui Sara è dipendente: né l'azienda, né il suo personale, né indirizzi o domini riconducibili a lei, né chi risulta suo cliente (la cita come RSPP, consulente o formatore). Il rischio è una denuncia. Vale per contatti, bozze, solleciti e invii, e prevale su ogni altra regola. Nel dubbio si scarta il contatto e lo si scrive nel report. L'elenco è nel foglio "Esclusi" del tracker.
+
 ## Regole che valgono per tutti
 
 1. **Fame sì, scorrettezze no.** Volume, costanza e richiamo puntuale. Niente promesse false, niente urgenze inventate, niente paura usata come leva, niente recensioni o testimonianze inventate.

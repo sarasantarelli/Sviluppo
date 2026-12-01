@@ -31,6 +31,16 @@ class TestRegole(unittest.TestCase):
     def test_privato_escluso(self):
         self.assertIsNotNone(regole.motivo_blocco(contatto(segmento="privato"), set()))
 
+    def test_datore_di_lavoro_mai_contattato(self):
+        for nome in ("Sicurezza e Gestioni Srl", "SICUREZZA & GESTIONI", "sicurezza-e-gestioni s.r.l."):
+            c = contatto(nome=nome)
+            self.assertIsNotNone(regole.motivo_blocco(c, set()))
+            self.assertFalse(regole.primo_contatto_possibile(c, set()))
+        c = contatto(email="info@sicurezzaegestioni.example")
+        self.assertIsNotNone(regole.motivo_blocco(c, set()))
+        c = contatto(stato="inviata", ultimo_contatto="2026-12-01", nome="Sicurezza e Gestioni")
+        self.assertFalse(regole.sollecito_dovuto(c, date(2026, 12, 20), 5, 1, set()))
+
     def test_email_non_valida(self):
         self.assertEqual(regole.motivo_blocco(contatto(email="boh"), set()), "email non valida")
 

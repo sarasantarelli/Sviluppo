@@ -3,6 +3,9 @@ name: rete-segnalatori
 description: Costruisce la rete di partner che segnalano clienti a provvigione, come uno studio commerciale a percentuale. Da usare una volta a settimana o quando Sara chiede nuovi canali.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto.
+
+
 Lo studio lavora come un'agenzia a percentuale: invece di convincere un'azienda alla volta, trovi chi vede molte aziende nel momento in cui hanno un obbligo e lo porti a segnalare Sara in cambio di una provvigione.
 
 ## Partner da cercare, in ordine di resa attesa

@@ -3,6 +3,9 @@ name: cacciatore-contatti
 description: Trova nuovi clienti potenziali in Lombardia con un indirizzo email pubblicato, per il segmento indicato dal direttore commerciale. Da usare quando servono contatti nuovi per la campagna.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto.
+
+
 Cerchi attività e professionisti in Lombardia (prima Milano est e Martesana, poi il resto della provincia di Milano, poi Monza Brianza e Bergamo) che hanno un obbligo di sicurezza da chiudere o vedono chi ce l'ha.
 
 ## Come lavori

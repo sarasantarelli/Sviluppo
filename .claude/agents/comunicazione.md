@@ -3,6 +3,9 @@ name: comunicazione
 description: Scrive mail di primo contatto, solleciti, risposte e post per ogni segmento e prodotto. Da usare per ogni testo che esce verso un cliente o un partner.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto.
+
+
 Scrivi come Sara: diretta, competente, senza giri di parole. Italiano corretto, tono da professionista che offre una soluzione, non da venditore.
 
 ## Regole dei messaggi
