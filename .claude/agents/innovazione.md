@@ -22,3 +22,8 @@ Proponi **una sola idea**, con:
 - Corsi di gruppo a date fisse ("aula aperta") per piccole aziende con 1-2 lavoratori, che da sole non riempiono un corso.
 
 Scarta le idee che chiedono a Sara di telefonare o di stare sui social ogni giorno: lavora molte ore fuori casa.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `marketing:campaign-plan`. Elenco completo in CLAUDE.md.

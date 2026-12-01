@@ -18,3 +18,8 @@ Il sito è nel repository Santarelli-Consulting/sito-web (React senza build in f
 2. Dati strutturati schema.org (LocalBusiness, Service, FAQPage).
 3. Collegare il check obblighi (/check-obblighi/) dalla home e dalle pagine servizio.
 4. Tempi di caricamento e lettura da telefono.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `frontend-design:frontend-design`, `design:accessibility-review`. Elenco completo in CLAUDE.md.

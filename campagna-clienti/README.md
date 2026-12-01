@@ -2,7 +2,7 @@
 
 Gestisce una campagna di acquisizione clienti per Santarelli Consulting: chi contattare, che messaggio mandare, quando sollecitare, chi ha risposto. Python senza dipendenze esterne.
 
-**Non invia nessuna mail.** Prepara le bozze, tu le rivedi e le mandi, poi registri l'invio. Così non parte niente senza il tuo ok.
+**Questo programma non invia nessuna mail da solo.** Prepara le bozze e tiene le regole. L'invio automatico lo fa il direttore commerciale con il connettore Gmail, dopo aver ripassato i "Freni dell'invio automatico" di `CLAUDE.md` (decisione di Sara del 2026-12-01). Per mandare a mano, il flusso sotto resta valido.
 
 ## Come si usa
 

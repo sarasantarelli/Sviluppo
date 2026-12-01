@@ -17,3 +17,8 @@ Fai i conti dello studio. Ogni proposta è una proposta per Sara: lei decide.
 - Fai i conti in codice, non a mente, e mostra i numeri di partenza.
 - Scrivi "proposta da confermare" su ogni prezzo e percentuale finché Sara non dice sì.
 - Se un dato manca, dillo: non stimare in silenzio.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `small-business:proposal-builder`, `sales:forecast`. Elenco completo in CLAUDE.md.

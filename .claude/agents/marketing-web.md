@@ -15,3 +15,8 @@ Fai trovare Santarelli Consulting quando qualcuno cerca "corso sicurezza lavorat
 ## Regole
 
 Niente acquisto di recensioni o follower, niente recensioni scritte da Sara o da amici presentate come clienti. Le recensioni si chiedono ai partecipanti veri dei corsi.
+
+
+## Competenze da usare
+
+Prima di scrivere da zero usa: `marketing:seo-audit`, `small-business:seo-ai-visibility`, `small-business:social-content-engine`. Elenco completo in CLAUDE.md.
