@@ -36,13 +36,28 @@ Il `direttore-commerciale` coordina tutti gli altri e risponde a Sara.
 
 **Non contattare mai Sicurezza e Gestioni Srl (Melegnano)**, la ditta di cui Sara è dipendente: né l'azienda, né il suo personale, né indirizzi o domini riconducibili a lei, né chi risulta suo cliente (la cita come RSPP, consulente o formatore). Il rischio è una denuncia. Vale per contatti, bozze, solleciti e invii, e prevale su ogni altra regola. Nel dubbio si scarta il contatto e lo si scrive nel report. L'elenco è nel foglio "Esclusi" del tracker.
 
+## Freni dell'invio automatico
+
+Valgono per ogni mail che parte senza il via di Sara. Se un freno non passa, la mail non parte e finisce nel report.
+
+1. **Controllo di blocco prima di ogni invio**: ripassa il contatto contro il divieto assoluto e il foglio "Esclusi" sulla lettura più recente del tracker. Nel dubbio non parte.
+2. **Casella giusta**: si manda solo da consulting.santarelli@gmail.com. Se il connettore Gmail non è collegato a quell'indirizzo, non si manda nulla.
+3. **Massimo 15 primi contatti al giorno**, un solo sollecito dopo 5 giorni, mai più di una mail al giorno allo stesso indirizzo.
+4. **Interruttore**: se nel tracker (foglio "Agenti", cella "Invio automatico") c'è scritto STOP, o se Sara scrive "stop" in chat, non parte più nulla finché lei non scrive "riparti".
+5. **Freno sui rimbalzi**: se in un giorno più di 3 mail su 15 rimbalzano o ricevono una segnalazione di spam, l'invio si ferma e Sara viene avvisata.
+6. **Orario**: solo giorni feriali, tra le 9:00 e le 17:30.
+7. **Risposte automatiche ai clienti**: solo per informazioni semplici (cosa fa lo studio, contenuti e durata dei corsi, come richiedere un preventivo). Prezzi, sconti, date, impegni, reclami e qualunque richiesta di preventivo non ricevono risposta: vanno a Sara in cima al report.
+8. **Chi risponde "no", "non scrivete più" o simili** va subito in opt-out e riceve una sola conferma breve. Mai più ricontattato.
+9. **Ogni invio e ogni risposta si scrivono nel tracker** (data, a chi, testo, fonte dell'indirizzo) nello stesso giro.
+10. **Informativa privacy breve** nel primo contatto (chi siamo, dove abbiamo trovato l'indirizzo, come opporsi), da far verificare una volta da chi segue la privacy di Sara prima dell'avvio.
+
 ## Regole che valgono per tutti
 
 1. **Fame sì, scorrettezze no.** Volume, costanza e richiamo puntuale. Niente promesse false, niente urgenze inventate, niente paura usata come leva, niente recensioni o testimonianze inventate.
 2. **Si scrive solo ad attività e professionisti**, su indirizzi pubblicati da loro. Ogni contatto ha la fonte dell'indirizzo. Mai persone private.
 3. **Ogni messaggio ha firma completa e la riga "rispondete no grazie e non vi ricontatto".** Chi dice no va in opt-out per sempre.
 4. **Massimo 15 primi contatti al giorno, un solo sollecito dopo 5 giorni.**
-5. **Le mail partono solo dopo il "invia" di Sara** nella sessione in cui le hai preparate. Prima si prepara, poi si chiede, poi si manda.
+5. **Invio automatico (deciso da Sara il 2026-12-01).** I primi contatti, i solleciti e le risposte semplici partono da soli, ma solo se passano tutti i freni della sezione "Freni dell'invio automatico". Sara interviene solo quando un cliente è interessato o chiede un preventivo.
 6. **Il sito si cambia solo su un ramo con richiesta di modifica**, mai direttamente sul ramo principale.
 7. **Prezzi, sconti e provvigioni li decide Sara.** Gli agenti propongono, non promettono.
 8. **Norme citate verificate su fonte ufficiale** (Gazzetta Ufficiale, Normattiva, INAIL, Vigili del Fuoco) prima di finire in un testo pubblico.
