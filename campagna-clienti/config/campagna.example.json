@@ -5,7 +5,7 @@
     "citta": "Cassina de' Pecchi",
     "telefono": "+39 388 126 0689"
   },
-  "limite_giornaliero": 15,
+  "limite_giornaliero": 25,
   "giorni_sollecito": 5,
   "max_solleciti": 1,
   "cartella_dati": "dati"

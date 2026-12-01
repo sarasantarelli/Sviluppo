@@ -25,7 +25,7 @@ Eventi per `segna`: `inviata`, `sollecito`, `risposta`, `proposta`, `chiusa`, `p
 | Senza `fonte` (dove è pubblicato l'indirizzo) | Non prepara la bozza |
 | Segmento `privato` | Escluso, scrive solo a attività e professionisti |
 | `dati/optout.txt` (indirizzo o dominio per riga) | Mai più contattato. `segna <id> optout` lo aggiunge da solo |
-| Limite giornaliero (15) | Si ferma dopo 15 messaggi al giorno |
+| Limite giornaliero (25) | Si ferma dopo 25 messaggi al giorno |
 | Sollecito dopo 5 giorni, uno solo | Poi il contatto va chiuso senza risposta |
 | Ogni messaggio ha firma e riga "no grazie" | Chi non vuole scrive e basta |
 

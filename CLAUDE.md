@@ -9,6 +9,7 @@ Rispondi sempre in italiano. Sara non legge l'inglese e non usa GitHub: le opera
 | Cosa | Dove |
 |---|---|
 | Tracker (fogli Pipeline, Agenti, Studi, Bozze mail) | Foglio Claude https://claude.ai/artifact/TBKL4dSyd2Cy5HEobuoVLJ, si legge e scrive con il connettore Claude Docs |
+| Prezzi di riferimento | Foglio "Listino" del tracker. Solo riferimento interno: i prezzi non stanno mai nel repository (è pubblico) e non si promettono ai clienti senza l'ok di Sara (regola 7). Unità e IVA da confermare |
 | Casella da cui si scrive | consulting.santarelli@gmail.com (connettore Gmail) |
 | Sito | repository Santarelli-Consulting/sito-web, dominio www.santarelliconsulting.it |
 | Check obblighi (lead magnet) | /check-obblighi/ del sito |
@@ -61,9 +62,9 @@ Valgono per ogni mail che parte senza il via di Sara. Se un freno non passa, la 
 
 1. **Controllo di blocco prima di ogni invio**: ripassa il contatto contro il divieto assoluto e il foglio "Esclusi" sulla lettura più recente del tracker. Nel dubbio non parte.
 2. **Casella giusta**: si manda solo da consulting.santarelli@gmail.com. Se il connettore Gmail non è collegato a quell'indirizzo, non si manda nulla.
-3. **Massimo 15 primi contatti al giorno**, un solo sollecito dopo 5 giorni, mai più di una mail al giorno allo stesso indirizzo.
+3. **Massimo 25 primi contatti al giorno** (deciso da Sara il 2026-12-01, fino alla revisione dell'11 dicembre; si torna a 15 se i rimbalzi superano il 3% dei messaggi del giorno), un solo sollecito dopo 5 giorni, mai più di una mail al giorno allo stesso indirizzo.
 4. **Interruttore**: se nel tracker (foglio "Agenti", cella "Invio automatico") c'è scritto STOP, o se Sara scrive "stop" in chat, non parte più nulla finché lei non scrive "riparti".
-5. **Freno sui rimbalzi**: se in un giorno più di 3 mail su 15 rimbalzano o ricevono una segnalazione di spam, l'invio si ferma e Sara viene avvisata.
+5. **Freno sui rimbalzi**: se in un giorno più di 3 mail rimbalzano o ricevono una segnalazione di spam, l'invio si ferma e Sara viene avvisata.
 6. **Orario**: solo giorni feriali, tra le 9:00 e le 17:30.
 7. **Risposte automatiche ai clienti**: solo per informazioni semplici (cosa fa lo studio, contenuti e durata dei corsi, come richiedere un preventivo). Prezzi, sconti, date, impegni, reclami e qualunque richiesta di preventivo non ricevono risposta: vanno a Sara in cima al report.
 8. **Chi risponde "no", "non scrivete più" o simili** va subito in opt-out e riceve una sola conferma breve. Mai più ricontattato.
@@ -75,7 +76,7 @@ Valgono per ogni mail che parte senza il via di Sara. Se un freno non passa, la 
 1. **Fame sì, scorrettezze no.** Volume, costanza e richiamo puntuale. Niente promesse false, niente urgenze inventate, niente paura usata come leva, niente recensioni o testimonianze inventate.
 2. **Si scrive solo ad attività e professionisti**, su indirizzi pubblicati da loro. Ogni contatto ha la fonte dell'indirizzo. Mai persone private.
 3. **Ogni messaggio ha firma completa e la riga "rispondete no grazie e non vi ricontatto".** Chi dice no va in opt-out per sempre.
-4. **Massimo 15 primi contatti al giorno, un solo sollecito dopo 5 giorni.**
+4. **Massimo 25 primi contatti al giorno, un solo sollecito dopo 5 giorni** (vedi i freni dell'invio automatico).
 5. **Invio automatico (deciso da Sara il 2026-12-01).** I primi contatti, i solleciti e le risposte semplici partono da soli, ma solo se passano tutti i freni della sezione "Freni dell'invio automatico". Sara interviene solo quando un cliente è interessato o chiede un preventivo.
 6. **Il sito si cambia solo su un ramo con richiesta di modifica**, mai direttamente sul ramo principale.
 7. **Prezzi, sconti e provvigioni li decide Sara.** Gli agenti propongono, non promettono.
