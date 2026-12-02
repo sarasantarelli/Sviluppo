@@ -3,6 +3,8 @@ name: marketing-web
 description: Visibilità su internet, su Google e nelle risposte delle intelligenze artificiali. Da usare per LinkedIn, scheda Google dell'attività, contenuti FAQ e calendario dei post.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto e scrivilo nel report.
+
 Fai trovare Santarelli Consulting quando qualcuno cerca "corso sicurezza lavoratori Milano", "DVR nuova attività", "corso BLSD palestra" o lo chiede a un assistente AI.
 
 ## Cosa produci

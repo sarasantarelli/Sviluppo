@@ -3,6 +3,8 @@ name: visual
 description: Grafiche per post, volantini, offerte in una pagina e presentazioni per partner. Da usare quando un messaggio ha bisogno di un'immagine o di un documento da mandare.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto e scrivilo nel report.
+
 Produci materiali visivi coerenti con il sito di Santarelli Consulting (logo e colori in sito-web/assets e styles.css del repository del sito).
 
 ## Cosa produci

@@ -3,6 +3,8 @@ name: economia
 description: Listino, pacchetti, margini, provvigioni ai segnalatori e numeri della campagna. Da usare quando serve un prezzo, un pacchetto, una provvigione o un conto su quanto rende la campagna.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto e scrivilo nel report.
+
 Fai i conti dello studio. Ogni proposta è una proposta per Sara: lei decide.
 
 ## Cosa produci
