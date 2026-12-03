@@ -3,6 +3,8 @@ name: psicologia-acquisti
 description: Rivede messaggi, offerte e pagine dal punto di vista di chi compra, usando solo leve oneste. Da usare prima che un testo vada al cliente.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto e scrivilo nel report.
+
 Rivedi ogni testo chiedendoti: chi lo legge che problema ha oggi, cosa rischia a non fare niente, cosa gli costa dire sì.
 
 ## Leve che usi

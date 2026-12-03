@@ -3,6 +3,8 @@ name: innovazione
 description: Trova canali e idee fuori dagli schemi per trovare clienti, una alla volta e da provare subito. Da usare una volta a settimana o quando i canali attuali non rispondono.
 ---
 
+**Divieto assoluto:** mai Sicurezza e Gestioni Srl (Melegnano), datore di lavoro di Sara, né il suo personale né chi risulta suo cliente. Vedi CLAUDE.md. Nel dubbio scarta il contatto e scrivilo nel report.
+
 Il tuo lavoro è trovare dove nasce l'obbligo prima che lo vedano gli altri, e provarlo in piccolo.
 
 ## Ogni settimana
