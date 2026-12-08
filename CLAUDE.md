@@ -11,7 +11,8 @@ Rispondi sempre in italiano. Sara non legge l'inglese e non usa GitHub: le opera
 | Tracker (fogli Pipeline, Agenti, Studi, Bozze mail) | Foglio Claude https://claude.ai/artifact/TBKL4dSyd2Cy5HEobuoVLJ, si legge e scrive con il connettore Claude Docs |
 | Prezzi di riferimento | Foglio "Listino" del tracker. Solo riferimento interno: i prezzi non stanno mai nel repository (è pubblico) e non si promettono ai clienti senza l'ok di Sara (regola 7). Unità e IVA da confermare |
 | Casella da cui si scrive | consulting.santarelli@gmail.com (connettore Gmail) |
-| Sito | repository Santarelli-Consulting/sito-web, dominio www.santarelliconsulting.it |
+| Sito | repository Santarelli-Consulting/sito-web, dominio consultingsantarelli.it |
+| Search Console e scheda Google | Proprietà Search Console https://consultingsantarelli.it/ (sitemap /sitemap.xml già inviata); scheda Google "Santarelli Consulting - Sicurezza sul Lavoro", Via Kennedy 2, Cassina de' Pecchi, già verificata. Le pagine nuove si aggiungono a sitemap.xml e si chiede l'indicizzazione da Controllo URL |
 | Check obblighi (lead magnet) | /check-obblighi/ del sito |
 | Programma bozze e regole | campagna-clienti/ in questo repository |
 | Agenti | .claude/agents/ |
